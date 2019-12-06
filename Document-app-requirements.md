@@ -8,3 +8,5 @@
 * rolling animation
 * auto roll checkbox
 
+**Note:**
+[Here's a link to our UI sketches.](https://awwapp.com/b/urvpzbkyq/)
