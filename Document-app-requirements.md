@@ -14,5 +14,5 @@
 * The card sorting should be independent of the player queue.
 
 **Note:**
-[Here's a link to our UI sketches.](https://awwapp.com/b/urvpzbkyq/)
-[Here's a link to our mobile UI sketches.](https://awwapp.com/b/ujxpna4tg/)
+* [Here's a link to our UI sketches.](https://awwapp.com/b/urvpzbkyq/)
+* [Here's a link to our mobile UI sketches.](https://awwapp.com/b/ujxpna4tg/)
